@@ -185,6 +185,7 @@ const servidor = http.createServer((req, res) => {
     <main>
         <div class="principal" id="inicio">
             <h2>Supere seus limites!</h2>
+            <h2>Confie você pode chegar lá</h2>
 
             <p>
                 Encontre inspiração para correr, conheça diferentes
