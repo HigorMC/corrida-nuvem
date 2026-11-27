@@ -1,0 +1,10 @@
+
+{
+    "name": "pacelab",
+    "version": "1.0.0",
+    "description": "Site informativo sobre corrida e treinamento",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    }
+}
